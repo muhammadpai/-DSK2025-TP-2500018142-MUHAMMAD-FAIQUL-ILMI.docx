@@ -4,8 +4,4 @@ Nim : 2500018142
 Kelas : C
 Prodi : Informatika
 
-Fingerprint Access Control System adalah sebuah aplikasi simulasi autentikasi sidik jari yang dikembangkan menggunakan bahasa assembly.
-Program ini dirancang untuk melindungi akses pengguna dengan mencocokkan data fingerprint yang diubah menjadi kode khusus dengan basis data
-yang tersimpan di memori.Sistem menerapkan batas maksimal tiga kali percobaan demi meningkatkan keamanan. Jika data cocok, pengguna diberikan
-izin masuk, sedangkan apabila terjadi kegagalan hingga tiga kali,akses akan otomatis diblokir. Aplikasi ini tidak memanfaatkan sensor fisik,
-melainkan menitikberatkan pada mekanisme logika autentikasi dan pengendalian akses pada tingkat sistem rendah.
+Fingerprint Access Control System ini sebenarnya adalah program simulasi autentikasi sidik jari yang kami buat memakai bahasa assembly. Konsepnya sederhana tapi aman: sistem akan mengubah input sidik jari menjadi kode khusus, lalu mencocokkannya dengan data yang sudah tersimpan di memori. Biar makin aman, kita batasi kesempatan pengerjaannya sampai tiga kali percobaan saja. Kalau kodenya cocok, akses langsung terbuka. Tapi kalau salah sampai tiga kali berturut-turut, sistem bakal otomatis memblokir aksesnya. Karena ini sifatnya simulasi, kita memang enggak pakai sensor fisik beneran. Ffokus utamanya lebih ke cara kerja logika autentikasi dan bagaimana kita mengendalikan akses di level sistem tingkat rendah (low-level system).
